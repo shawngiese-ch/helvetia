@@ -1,1 +1,2 @@
 ae61da7787b652257fcbf956083c6d4252b82cb09baf2c56f069bfdcbccd2d87  helvetia-neoforge-1.21.1-0.1.0-alpha.34.jar
+c8bec1c28c70104edd9c2c512a839297eb37135830f58ab77480ddef10f150da  helvetia-neoforge-1.21.1-0.1.0-beta.1.jar
